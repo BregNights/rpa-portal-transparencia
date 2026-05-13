@@ -1,0 +1,61 @@
+{"timestamp": "2026-05-13T19:14:48.071746Z", "level": "INFO", "logger": "rpa", "message": "Arquivo já existe localmente: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-0\\test_download_uses_cached_file0\\servidores_01_2024.zip — pulando download."}
+{"timestamp": "2026-05-13T19:14:48.081538Z", "level": "INFO", "logger": "rpa", "message": "Iniciando download: https://portaldatransparencia.gov.br/download-de-dados/servidores/200099_Servidores.zip"}
+{"timestamp": "2026-05-13T19:14:48.082117Z", "level": "ERROR", "logger": "rpa", "message": "Erro HTTP 404 ao baixar https://portaldatransparencia.gov.br/download-de-dados/servidores/200099_Servidores.zip (tentativa 1/3)"}
+{"timestamp": "2026-05-13T19:14:48.090974Z", "level": "INFO", "logger": "rpa", "message": "Iniciando download: https://portaldatransparencia.gov.br/download-de-dados/servidores/202401_Servidores.zip"}
+{"timestamp": "2026-05-13T19:14:48.091473Z", "level": "ERROR", "logger": "rpa", "message": "Falha de conexão (tentativa 1/3): unreachable"}
+{"timestamp": "2026-05-13T19:14:48.091765Z", "level": "INFO", "logger": "rpa", "message": "Aguardando 5s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:14:48.092422Z", "level": "ERROR", "logger": "rpa", "message": "Falha de conexão (tentativa 2/3): unreachable"}
+{"timestamp": "2026-05-13T19:14:48.092706Z", "level": "INFO", "logger": "rpa", "message": "Aguardando 10s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:14:48.093089Z", "level": "ERROR", "logger": "rpa", "message": "Falha de conexão (tentativa 3/3): unreachable"}
+{"timestamp": "2026-05-13T19:14:48.093449Z", "level": "INFO", "logger": "rpa", "message": "Aguardando 15s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:14:48.102075Z", "level": "INFO", "logger": "rpa", "message": "Iniciando download: https://portaldatransparencia.gov.br/download-de-dados/servidores/202401_Servidores.zip"}
+{"timestamp": "2026-05-13T19:14:48.102654Z", "level": "ERROR", "logger": "rpa", "message": "Timeout (tentativa 1/3): timed out"}
+{"timestamp": "2026-05-13T19:14:48.103019Z", "level": "INFO", "logger": "rpa", "message": "Aguardando 5s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:14:48.103925Z", "level": "ERROR", "logger": "rpa", "message": "Timeout (tentativa 2/3): timed out"}
+{"timestamp": "2026-05-13T19:14:48.104509Z", "level": "INFO", "logger": "rpa", "message": "Aguardando 10s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:14:48.105250Z", "level": "ERROR", "logger": "rpa", "message": "Timeout (tentativa 3/3): timed out"}
+{"timestamp": "2026-05-13T19:14:48.105697Z", "level": "INFO", "logger": "rpa", "message": "Aguardando 15s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:14:48.126260Z", "level": "INFO", "logger": "rpa", "message": "Extraindo arquivo ZIP: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-0\\test_extract_and_process_summa0\\servidores_01_2024.zip"}
+{"timestamp": "2026-05-13T19:14:48.143554Z", "level": "INFO", "logger": "rpa", "message": "Arquivo de remuneração encontrado: 202401_Remuneracao.csv"}
+{"timestamp": "2026-05-13T19:14:48.146396Z", "level": "INFO", "logger": "rpa", "message": "Linhas carregadas: 11"}
+{"timestamp": "2026-05-13T19:14:48.159052Z", "level": "INFO", "logger": "rpa", "message": "CSV salvo em: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-0\\test_extract_and_process_summa0\\servidores_01_2024.csv"}
+{"timestamp": "2026-05-13T19:14:48.166922Z", "level": "INFO", "logger": "rpa", "message": "Extraindo arquivo ZIP: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-0\\test_extract_and_process_saves0\\servidores_01_2024.zip"}
+{"timestamp": "2026-05-13T19:14:48.169423Z", "level": "INFO", "logger": "rpa", "message": "Arquivo de remuneração encontrado: 202401_Remuneracao.csv"}
+{"timestamp": "2026-05-13T19:14:48.171539Z", "level": "INFO", "logger": "rpa", "message": "Linhas carregadas: 11"}
+{"timestamp": "2026-05-13T19:14:48.183804Z", "level": "INFO", "logger": "rpa", "message": "CSV salvo em: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-0\\test_extract_and_process_saves0\\servidores_01_2024.csv"}
+{"timestamp": "2026-05-13T19:14:48.208232Z", "level": "INFO", "logger": "rpa", "message": "Extraindo arquivo ZIP: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-0\\test_extract_and_process_missi0\\servidores_01_2024.zip"}
+{"timestamp": "2026-05-13T19:16:08.830547+00:00", "level": "INFO", "logger": "rpa", "message": "Arquivo já existe localmente: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-1\\test_download_uses_cached_file0\\servidores_01_2024.zip — pulando download."}
+{"timestamp": "2026-05-13T19:16:08.846034+00:00", "level": "INFO", "logger": "rpa", "message": "Iniciando download: https://portaldatransparencia.gov.br/download-de-dados/servidores/200099_Servidores.zip"}
+{"timestamp": "2026-05-13T19:16:08.846832+00:00", "level": "ERROR", "logger": "rpa", "message": "Erro HTTP 404 ao baixar https://portaldatransparencia.gov.br/download-de-dados/servidores/200099_Servidores.zip (tentativa 1/3)"}
+{"timestamp": "2026-05-13T19:16:08.857055+00:00", "level": "INFO", "logger": "rpa", "message": "Iniciando download: https://portaldatransparencia.gov.br/download-de-dados/servidores/202401_Servidores.zip"}
+{"timestamp": "2026-05-13T19:16:08.857612+00:00", "level": "ERROR", "logger": "rpa", "message": "Falha de conexão (tentativa 1/3): unreachable"}
+{"timestamp": "2026-05-13T19:16:08.857958+00:00", "level": "INFO", "logger": "rpa", "message": "Aguardando 5s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:16:08.858793+00:00", "level": "ERROR", "logger": "rpa", "message": "Falha de conexão (tentativa 2/3): unreachable"}
+{"timestamp": "2026-05-13T19:16:08.859161+00:00", "level": "INFO", "logger": "rpa", "message": "Aguardando 10s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:16:08.859631+00:00", "level": "ERROR", "logger": "rpa", "message": "Falha de conexão (tentativa 3/3): unreachable"}
+{"timestamp": "2026-05-13T19:16:08.859957+00:00", "level": "INFO", "logger": "rpa", "message": "Aguardando 15s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:16:08.870094+00:00", "level": "INFO", "logger": "rpa", "message": "Iniciando download: https://portaldatransparencia.gov.br/download-de-dados/servidores/202401_Servidores.zip"}
+{"timestamp": "2026-05-13T19:16:08.870655+00:00", "level": "ERROR", "logger": "rpa", "message": "Timeout (tentativa 1/3): timed out"}
+{"timestamp": "2026-05-13T19:16:08.871039+00:00", "level": "INFO", "logger": "rpa", "message": "Aguardando 5s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:16:08.871899+00:00", "level": "ERROR", "logger": "rpa", "message": "Timeout (tentativa 2/3): timed out"}
+{"timestamp": "2026-05-13T19:16:08.872280+00:00", "level": "INFO", "logger": "rpa", "message": "Aguardando 10s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:16:08.872846+00:00", "level": "ERROR", "logger": "rpa", "message": "Timeout (tentativa 3/3): timed out"}
+{"timestamp": "2026-05-13T19:16:08.873226+00:00", "level": "INFO", "logger": "rpa", "message": "Aguardando 15s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:16:08.899870+00:00", "level": "INFO", "logger": "rpa", "message": "Extraindo arquivo ZIP: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-1\\test_extract_and_process_summa0\\servidores_01_2024.zip"}
+{"timestamp": "2026-05-13T19:16:08.943253+00:00", "level": "INFO", "logger": "rpa", "message": "Arquivo de remuneração encontrado: 202401_Remuneracao.csv"}
+{"timestamp": "2026-05-13T19:16:08.946979+00:00", "level": "INFO", "logger": "rpa", "message": "Linhas carregadas: 11"}
+{"timestamp": "2026-05-13T19:16:08.980162+00:00", "level": "INFO", "logger": "rpa", "message": "CSV salvo em: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-1\\test_extract_and_process_summa0\\servidores_01_2024.csv"}
+{"timestamp": "2026-05-13T19:16:08.991977+00:00", "level": "INFO", "logger": "rpa", "message": "Extraindo arquivo ZIP: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-1\\test_extract_and_process_saves0\\servidores_01_2024.zip"}
+{"timestamp": "2026-05-13T19:16:08.998763+00:00", "level": "INFO", "logger": "rpa", "message": "Arquivo de remuneração encontrado: 202401_Remuneracao.csv"}
+{"timestamp": "2026-05-13T19:16:09.001088+00:00", "level": "INFO", "logger": "rpa", "message": "Linhas carregadas: 11"}
+{"timestamp": "2026-05-13T19:16:09.015670+00:00", "level": "INFO", "logger": "rpa", "message": "CSV salvo em: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-1\\test_extract_and_process_saves0\\servidores_01_2024.csv"}
+{"timestamp": "2026-05-13T19:16:09.055894+00:00", "level": "INFO", "logger": "rpa", "message": "Extraindo arquivo ZIP: C:\\Users\\Usuario\\AppData\\Local\\Temp\\pytest-of-Suporte\\pytest-1\\test_extract_and_process_missi0\\servidores_01_2024.zip"}
+{"timestamp": "2026-05-13T19:19:50.673963+00:00", "level": "INFO", "logger": "rpa", "message": "Iniciando robô — competência 01/2024"}
+{"timestamp": "2026-05-13T19:19:50.674739+00:00", "level": "INFO", "logger": "rpa", "message": "Iniciando download: https://portaldatransparencia.gov.br/download-de-dados/servidores/202401_Servidores.zip"}
+{"timestamp": "2026-05-13T19:19:51.932391+00:00", "level": "ERROR", "logger": "rpa", "message": "Erro HTTP 403 ao baixar https://portaldatransparencia.gov.br/download-de-dados/servidores/202401_Servidores.zip (tentativa 1/3)"}
+{"timestamp": "2026-05-13T19:19:51.932830+00:00", "level": "INFO", "logger": "rpa", "message": "Aguardando 5s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:19:58.002881+00:00", "level": "ERROR", "logger": "rpa", "message": "Erro HTTP 403 ao baixar https://portaldatransparencia.gov.br/download-de-dados/servidores/202401_Servidores.zip (tentativa 2/3)"}
+{"timestamp": "2026-05-13T19:19:58.003985+00:00", "level": "INFO", "logger": "rpa", "message": "Aguardando 10s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:20:09.217764+00:00", "level": "ERROR", "logger": "rpa", "message": "Erro HTTP 403 ao baixar https://portaldatransparencia.gov.br/download-de-dados/servidores/202401_Servidores.zip (tentativa 3/3)"}
+{"timestamp": "2026-05-13T19:20:09.218300+00:00", "level": "INFO", "logger": "rpa", "message": "Aguardando 15s antes da próxima tentativa…"}
+{"timestamp": "2026-05-13T19:20:24.220280+00:00", "level": "ERROR", "logger": "rpa", "message": "Não foi possível baixar o arquivo após 3 tentativas. Verifique sua conexão ou tente novamente mais tarde."}
