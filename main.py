@@ -8,7 +8,7 @@ import argparse
 import sys
 from datetime import date
 
-from src.downloader import download
+from src.downloader import ORIGENS, download
 from src.logger_config import setup_logger
 from src.processor import extract_and_process, print_summary
 
@@ -38,6 +38,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         default="data",
         help="Diretório para salvar arquivos baixados (padrão: data/)",
     )
+    parser.add_argument(
+        "--origem",
+        default="Servidores_SIAPE",
+        choices=ORIGENS,
+        help="Origem dos dados no portal (padrão: Servidores_SIAPE)",
+    )
     return parser.parse_args(argv)
 
 
@@ -64,7 +70,7 @@ def main(argv: list[str] | None = None) -> int:
     logger.info(f"Iniciando robô — competência {args.mes:02d}/{args.ano}")
 
     try:
-        zip_path = download(args.mes, args.ano, dest_dir=args.data_dir)
+        zip_path = download(args.mes, args.ano, dest_dir=args.data_dir, origem=args.origem)
         summary = extract_and_process(zip_path, args.mes, args.ano, output_dir=args.data_dir)
         print_summary(summary)
         logger.info("Robô finalizado com sucesso.")

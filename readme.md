@@ -119,6 +119,19 @@ Cada execução grava um arquivo `.log` com entradas JSON (timestamp ISO-8601, n
 
 ---
 
+## Uso de IA no desenvolvimento
+
+Este projeto foi desenvolvido com o auxílio do **Claude (Anthropic)**. A IA foi usada para:
+
+- Gerar o esqueleto inicial dos módulos (`downloader.py`, `processor.py`, `logger_config.py`, `main.py`) com base nos requisitos do desafio.
+- Investigar a estrutura real do Portal da Transparência: a URL correta para download (`{YYYYMM}_{origem}`, sem extensão `.zip`), a necessidade de cookie de sessão por causa do AWS WAF do portal, os nomes exatos das colunas do CSV e o encoding `latin-1`.
+- Escrever e corrigir os testes automatizados, incluindo a estratégia de mock para `requests.Session`.
+- Redigir este README.
+
+O fluxo de trabalho foi iterativo: a IA propunha implementações, eu executava e validava contra o portal real, e ajustávamos juntos com base nos erros retornados (403, URL errada, headers ausentes, nomes de colunas incorretos). Nenhum trecho foi aceito sem ser executado e verificado.
+
+---
+
 ## Tratamento de erros
 
 | Situação                              | Comportamento                                          |
@@ -131,8 +144,3 @@ Cada execução grava um arquivo `.log` com entradas JSON (timestamp ISO-8601, n
 
 ---
 
-## Limitações
-
-- O portal publica os dados com alguns dias/semanas de atraso após o fechamento da folha; competências recentes podem retornar 404.
-- O download de arquivos mensais pode ultrapassar 500 MB — necessita de boa conexão e espaço em disco.
-- O robô não realiza autenticação; caso o portal passe a exigir login para downloads bulk, será necessário adicionar sessão com cookies.

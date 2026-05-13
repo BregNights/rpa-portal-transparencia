@@ -11,12 +11,13 @@ logger = setup_logger()
 
 # Column names used by the portal (semicolon-separated, latin-1 encoded).
 # The portal may rename columns between releases; we try alternatives.
+# Column names as published by the portal (latin-1 decoded to Unicode).
 REMUNERATION_COLUMNS = [
-    "REMUNERAÇÃO BÁSICA BRUTA (R$)",
+    "REMUNERAÇÃO BÁSICA BRUTA (R$)",   # current format (verified Jan/2024)
     "Remuneração Básica Bruta (R$)",
     "REMUNERAÇÃO BÁSICA BRUTA",
     "Remuneração Básica Bruta",
-    "REMUNERACAO BASICA BRUTA (R$)",
+    "REMUNERACAO BASICA BRUTA (R$)",   # older releases without accents
 ]
 
 NAME_COLUMNS = ["NOME", "Nome"]
